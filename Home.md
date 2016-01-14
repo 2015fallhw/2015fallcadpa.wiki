@@ -55,3 +55,7 @@ Welcome to the 2015fallcadpa wiki!
 <a href='http://2015fallhw.github.io/2015fallcadpa/user/40323154/'>40323154</a>
 <a href='http://2015fallhw.github.io/2015fallcadpa/user/40323155/'>40323155</a>
 <a href='http://2015fallhw.github.io/2015fallcadpa/user/40323156/'>40323156</a>
+
+期末考週缺席名單:
+
+40223116 40223252 40323126 40323142 40323151
